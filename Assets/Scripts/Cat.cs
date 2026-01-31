@@ -99,7 +99,8 @@ public class Cat : MonoBehaviour
                     GameObject _spawnEffect = Instantiate(_spawner._mergeParticleEffect, newSpawnPostion, Quaternion.identity);
                     _spawnEffect.transform.localScale = _newCat.transform.localScale;
                     _spawnEffect.GetComponent<ParticleSystem>().startColor = _newCat.GetComponent<Cat>()._mainColor;
-
+                    _spawner.MergeSound();
+                    _gameManager.AddScore(_catLvl);
 
                     Destroy(collision.gameObject);
                     Destroy(gameObject);

@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ellips_0: 6279822719659663041
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

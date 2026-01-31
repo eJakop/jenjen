@@ -7,17 +7,18 @@ public class Spawner : MonoBehaviour
 {
     public Transform _startLine;
     public Transform _spawnPoint;
-    public Transform _deadLine,_leftWall, _rightWall, _pefick;
+    public Transform _deadLine;
     public Transform _catsDroppingTransfrom;
     public Transform _mousePositionLimit;
     public GameManager _gameManager;
-    bool _isSpawned, _onTouch;
+    bool _isSpawned;
     float _spawnDelayTime = 0.5f;
     float _droppingCatSpriteSize;
     public GameObject[] _catsPrefabs;
     GameObject _droppingCat;
     int _catsIndexGenerator, _catRandomLvl, _catNextRandomLvl;
     public GameObject _mergeParticleEffect;
+    public AudioSource _mergeSound, _dropSound;
     public Image _nextCatIcon;
 
     void Start()
@@ -25,13 +26,13 @@ public class Spawner : MonoBehaviour
         _catRandomLvl = CatRandrom();
         SpawnCat();
         _gameManager = FindFirstObjectByType<GameManager>();
+    }
 
-        float cameraHeight = Camera.main.orthographicSize * 2;
-        float cameraWidth = cameraHeight * Screen.width / Screen.height; 
-        _leftWall.position = new Vector3(-cameraWidth / 2, _leftWall.position.y);
-        _rightWall.position = new Vector3(cameraWidth / 2, _leftWall.position.y);
-
-        _pefick.transform.localScale = Vector3.one * cameraWidth * 0.22f;
+    public void MergeSound()
+    {
+        GameObject ms = Instantiate(_mergeSound.gameObject);
+        ms.GetComponent<AudioSource>().Play();
+        Destroy(ms, 1);
     }
 
 
@@ -83,7 +84,7 @@ public class Spawner : MonoBehaviour
         _droppingCat.transform.parent = _catsDroppingTransfrom;
         _droppingCat.GetComponent<Rigidbody2D>().gravityScale = 1;
         _droppingCat.GetComponent<Cat>().onDrop();
-   
+        _dropSound.Play();
     }
 
     void SpawnCat()
