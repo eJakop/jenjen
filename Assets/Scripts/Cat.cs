@@ -21,12 +21,13 @@ public class Cat : MonoBehaviour
 
         if (_isSpawner)
         {
-            _animator.SetTrigger("idle1");
+            _animator.SetTrigger("idle2");
             GetComponent<PolygonCollider2D>().enabled = false;
             GetComponent<CapsuleCollider2D>().enabled = false;
         }
         else
         {
+            _animator.SetTrigger("idle1");
             GetComponent<PolygonCollider2D>().enabled = true;
             GetComponent<CapsuleCollider2D>().enabled = true;
         }
@@ -67,7 +68,7 @@ public class Cat : MonoBehaviour
 
     IEnumerator onAnimTriggerIdle2()
     {
-        yield return new WaitForSeconds(Random.Range(3, 10));
+        yield return new WaitForSeconds(Random.Range(2, 7));
         _animator.SetTrigger("idle2");
         StartCoroutine(onAnimTriggerIdle1());
     }
@@ -99,7 +100,7 @@ public class Cat : MonoBehaviour
                     GameObject _spawnEffect = Instantiate(_spawner._mergeParticleEffect, newSpawnPostion, Quaternion.identity);
                     _spawnEffect.transform.localScale = _newCat.transform.localScale;
                     _spawnEffect.GetComponent<ParticleSystem>().startColor = _newCat.GetComponent<Cat>()._mainColor;
-                    _spawner.MergeSound();
+                    _spawner.MergeSound(_catLvl);
                     _gameManager.AddScore(_catLvl);
 
                     Destroy(collision.gameObject);

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bf0de8e8bd294f04484a216b8861ff81
+guid: f9f6bac1367aac2468a5c4feace76dc0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -461746643246299874
-    second: trophy_17620762_0
+      213: -866562864286132485
+    second: CatsBar_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,30 +109,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: trophy_17620762_0
+      name: CatsBar_0
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
         y: 0
-        width: 504
-        height: 512
+        width: 1668
+        height: 193
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e154319dfdb8799f0800000000000000
-      internalID: -461746643246299874
+      spriteID: bf61eaa8aa959f3f0800000000000000
+      internalID: -866562864286132485
       vertices: []
       indices: 
       edges: []
@@ -161,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      trophy_17620762_0: -461746643246299874
+      CatsBar_0: -866562864286132485
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

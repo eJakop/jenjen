@@ -169,11 +169,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b3bc70f5ea54d14eb903a71dfd7e11b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _defaulteIcon: {fileID: -855298285791758126, guid: 9812426e1d8fe4f4a83505087e8d6cd5, type: 3}
+  _defaulteIcon: {fileID: 550021541196618024, guid: 24d9263e3206fd44e82273a90d8f83b3, type: 3}
   _animator: {fileID: 3101252810491479109, guid: b348e0f5cfb9cd149aac0c5415430440, type: 3}
   _index: 0
   _catLvl: 7
-  _mainColor: {r: 0.9921569, g: 0.8588236, b: 0.7058824, a: 1}
+  _mainColor: {r: 0.68235296, g: 0.6, b: 0.7843138, a: 1}
   _isSpawner: 0
 --- !u!60 &788915848848237315
 PolygonCollider2D:
@@ -340,12 +340,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 12
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -6470460504253458178, guid: 2dae8a0ff9b15124d85a2879f977e1f6, type: 3}
+  m_Sprite: {fileID: 8201052765951555194, guid: 34ad8c9e34ca25845b8d39c9caa6bec5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 3.63, y: 3.18}
+  m_Size: {x: 3.63, y: 3.21}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -463,12 +463,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 11
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6937817954938267909, guid: c499cc50369a51f4d8495a78591c272e, type: 3}
+  m_Sprite: {fileID: 6441457479204342546, guid: 368e97d86be6abe4888df292ed2d22b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 3.63, y: 3.18}
+  m_Size: {x: 3.63, y: 3.22}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -554,12 +554,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -855298285791758126, guid: 9812426e1d8fe4f4a83505087e8d6cd5, type: 3}
+  m_Sprite: {fileID: 550021541196618024, guid: 24d9263e3206fd44e82273a90d8f83b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 3.63, y: 3.18}
+  m_Size: {x: 3.63, y: 3.21}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

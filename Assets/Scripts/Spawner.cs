@@ -18,7 +18,7 @@ public class Spawner : MonoBehaviour
     GameObject _droppingCat;
     int _catsIndexGenerator, _catRandomLvl, _catNextRandomLvl;
     public GameObject _mergeParticleEffect;
-    public AudioSource _mergeSound, _dropSound;
+    public AudioSource _mergeSound, _mergeSound2, _dropSound;
     public Image _nextCatIcon;
 
     void Start()
@@ -28,11 +28,11 @@ public class Spawner : MonoBehaviour
         _gameManager = FindFirstObjectByType<GameManager>();
     }
 
-    public void MergeSound()
+    public void MergeSound(int catLvl)
     {
-        GameObject ms = Instantiate(_mergeSound.gameObject);
-        ms.GetComponent<AudioSource>().Play();
-        Destroy(ms, 1);
+        _mergeSound.Play();
+        _mergeSound2.Play();
+        _mergeSound.pitch = 1 - 0.02f * catLvl;
     }
 
 
