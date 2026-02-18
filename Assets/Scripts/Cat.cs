@@ -64,6 +64,9 @@ public class Cat : MonoBehaviour
         this._index = _index;
         _isSpawner = false;
         StartCoroutine(onAnimTriggerIdle2());
+#if UNITY_ANDROID
+        Vibration.Vibrate(50); // Короткая вибрация 50ms
+#endif
     }
 
     IEnumerator onAnimTriggerIdle2()

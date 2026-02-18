@@ -169,7 +169,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b3bc70f5ea54d14eb903a71dfd7e11b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _defaulteIcon: {fileID: -855298285791758126, guid: 4ebe6c878c9e2274f91330d7d6c94a32, type: 3}
+  _defaulteIcon: {fileID: -855298285791758126, guid: d639c6943ecda924eacf61d5fa04c48b, type: 3}
   _animator: {fileID: 3101252810491479109, guid: b348e0f5cfb9cd149aac0c5415430440, type: 3}
   _index: 0
   _catLvl: 4
